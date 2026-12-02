@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:46+00:00",
+ "updated": "2026-12-02T06:16+00:00",
  "news": [
   {
    "title": "Você sabe o que é Esclerose Múltipla? Informe-se com dr Júlio Pereira!",
@@ -108,20 +108,6 @@
    "type": "Ensaio clínico randomizado"
   },
   {
-   "title": "Cognitive resilience and improvements in health-related quality of life over 4 years in people with relapsing multiple sclerosis treated with cladribine tablets: Results from the CLARIFY-MS Extension study.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42966339/",
-   "journal": "Multiple sclerosis and related disorders",
-   "date": "2026-12-01",
-   "type": "Ensaio clínico randomizado"
-  },
-  {
-   "title": "Low-fat diet reduces fatigue and alters serum metabolomic pathways in people with multiple sclerosis: a sub-study of a randomized controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42966337/",
-   "journal": "Multiple sclerosis and related disorders",
-   "date": "2026-12-01",
-   "type": "Ensaio clínico randomizado"
-  },
-  {
    "title": "Effect of whole-body cryotherapy on biomechanical parameters of gait in patients with multiple sclerosis - controlled randomised studies.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43109504/",
    "journal": "Acta of bioengineering and biomechanics",
@@ -141,6 +127,20 @@
    "journal": "Medicine",
    "date": "2026-11-20",
    "type": "Metanálise"
+  },
+  {
+   "title": "Hypogammaglobulinemia and infection risk in people with multiple sclerosis: a systematic literature review comparing anti-CD20 therapies with Cladribine tablets.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43115679/",
+   "journal": "Frontiers in neurology",
+   "date": "2026-11-16",
+   "type": "Revisão sistemática"
+  },
+  {
+   "title": "Potential adjunct disease-modifying effects of exercise and physical activity in multiple sclerosis: an umbrella review of disease activity/progression, safety, and inflammatory-neurobiomarker evidence.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43115194/",
+   "journal": "Frontiers in immunology",
+   "date": "2026-11-16",
+   "type": "Revisão sistemática"
   },
   {
    "title": "[Spasticity in Multiple Sclerosis: 2026 Expert Consensus].",
@@ -231,5 +231,7 @@
    "date": "2026-10-07"
   }
  ],
- "errors": []
+ "errors": [
+  "news: HTTP Error 429: Too Many Requests"
+ ]
 }
