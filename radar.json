@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:48+00:00",
+ "updated": "2026-12-04T17:31+00:00",
  "news": [
   {
    "title": "Esclerose múltipla em foco na Escola de Medicina da UMinho",
@@ -98,13 +98,6 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/43019492/",
    "journal": "Neurology(R) neuroimmunology & neuroinflammation",
    "date": "2027-01-01",
-   "type": "Ensaio clínico randomizado"
-  },
-  {
-   "title": "Effect of Repetitive Transcranial Magnetic Stimulation (rTMS) on Serum Neurofilament Light Chain (sNfL) and its Correlation to Cognitive Function in Multiple Sclerosis.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42974774/",
-   "journal": "NeuroRehabilitation",
-   "date": "2026-12-01",
    "type": "Ensaio clínico randomizado"
   },
   {
@@ -224,5 +217,7 @@
    "date": "2026-10-07"
   }
  ],
- "errors": []
+ "errors": [
+  "news: HTTP Error 429: Too Many Requests"
+ ]
 }
