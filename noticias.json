@@ -1,6 +1,105 @@
 {
- "updated": "2026-12-08T01:24:55+00:00",
+ "updated": "2026-12-15T09:35:10+00:00",
  "watch": [
+  {
+   "date": "2026-12-10",
+   "title": "Find Therapeutics Announces FDA Fast Track Designation for Tasronetide (FTX-101) for Relapsing Forms of Multiple Sclerosis",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaW4tZG91UkV0SkYzLXRPNjVjX2VFWWFmOHJuRVFLcTRBQVRFc20xX3VEdFVublNDOXVnR25wTThHeGQ4X2tvTWRHZl9xaTNTNW92VEQteDVQUTdOUFNzZHQ3T0pROWZmZUNXbVotdkQ2cmJFbkJPVXBZR2JaNWFjeVRYRGFfQzhSUEctRHBSM0l6M05iSjZwZ2tsVHFUTWlHOWdCMFlSRWdCNEZIdWZFaEh3aFBBSG9wakhMajJlLUJmQ0ZRT1RnSVJHMzNHNFExWnNWM1hkV1lWMkM5dDd1LU16Nm1mLUlON3dOZlIzQ0tsQQ?oc=5",
+   "source": "BioSpace",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Developer discontinuing drug for relapsing MS, halting ongoing trials",
+   "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/oral-therapy-relapsing-ms-fails-meet-key-goal-phase-3-clinical-trials/",
+   "source": "Multiple Sclerosis News Today",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": true
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Oral med for relapsing MS fails to meet key goal in late-stage trials",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUENsc1pMQ3h6XzVXN1J0T25jNTlWQnJ0V0dkY3pkTDdHYS1oMFZiMTNFeDhMVkZ1LS1DTFJZcEJ4aVZKNGFHbjNHLWR2OE9hWnZSekpZS21PeGVMbFRIdloxcXhMZHlOSDlzOU96ZXRVUE45TERSLW9xRkRpQWZvbjNMdC1RT2F1cDJtNUgyN2dDb1hCNktXUXVGOTFyRnVJVGh6WFlOQkVubEg2cGZzbWdXcjJZMXBLWkJnc19sZkpCT0taU3JlX2xoQQ?oc=5",
+   "source": "Multiple Sclerosis News Today",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-09",
+   "title": "Vidofludimus Calcium Discontinued in Relapsing MS After Phase 3 Setback",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQmJtRi1IS2lGaG9IYjhPWkl6ekw3UkVRcWkyWlZ6ZFRaUUNFRkxoT0EyUUZRNkYwT2FCRXF5VExVRnNaLW1xSlkzNGdSdHZHZmFJVXdqQVlmeVBjNGRQenJ0Z1hlVTRWZUVDTHQyb2tLZjlodHlnNDBZSlhRYWs3ZktiYU5GZTFMalRmclNrRVM2cmRENVgwTmRpN0J4WWJKMll6V1pGYjJoNkE?oc=5",
+   "source": "Neurology Advisor",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Vidofludimus Calcium Fails to Meet Primary End Point in Phase 3 ENSURE Trials for Relapsing MS",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUE1BbnhfSnR3Qmo5Und1V1h4alJqYXEtaUpmQ3JxaDhpZXJJVHFqUjVEdEV0SmY1d3M2M0luMXVoX3NFTjF2NnBzM0Y2Rk1qU3lrZjlrVUNGcjhCcUJxcHBmRG1ZWTc2N1o2TWpxNzN2bGJFWG5jT0lqWTdGU21ZQnk5eEtqcHdVdjg4cGptS05QdnljRm82N1A2R1o?oc=5",
+   "source": "NeurologyLive",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Immunic Announces Topline Results for Phase 3 ENSURE-1 and ENSURE-2 Trials of Vidofludimus Calcium in Relapsing Multiple Sclerosis",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNZzFuQ2JrMDY0Q25fZ1NGUEItYWtLanlYenBOSGpVZDhyNDg4cTRLU2JGQVZTVlVQNnJRMGpYbk5PaFNERmZ4aVl5b0xCdEV6N3ZoTjRHcUZBNkxUQ21OM2gyc2ZuZkNYdGNtRDBnQW5XYjdFRHc3a1dZeVdabFFCSXluR3lTdlZDb3Q5d0pQOHhUTWYtTUZ2cFE1cEpzN0g3U2Y4MG5iX1NGajNtZGxTRHA3eWtsaV9td091S0htY08zenRzMmNfejFtNEUwWkRmM1UxNnpwQzhHVE5yVkxYa0JRUlkwQ3F2bl80NHd6U284T0ZqdFA2Wi1NRjh5cE1Sb09kZnJnNVQ3M1VKcjNINmxORXA?oc=5",
+   "source": "PR Newswire",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-08",
+   "title": "FDA grants first authorization for blood test to assess multiple sclerosis activity — News-Medical",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObnkwVzhxRkdRM29zeUtTT3MyUnktMTZybmI5M1RUa21EaTVRbEhWX0FUclVvLVg1MFB3RUgyNElYV2hNTlltYzhsTVM0ZGxaZzJ2aE5GbjQtLVcxaVdWMFY2YUloNDlxUGpPUFVwbjhkSkJPMW9qRGNCYl9iYjBxTU16UnB4eUYwcW5iVTN0UVg4Z3Z2d096NkRaZFlCVG9RM1NEWXVyYlNrSjJIblc1cjV5aWItUHlvTlhiWC1qVGk5QnpBeGhMMHUyYVM?oc=5",
+   "source": "UA.NEWS",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-08",
+   "title": "Immunic Suffers Major Clinical Setback As Multiple Sclerosis Trials Fail",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnZST3dXVmlNaXA0S2RMZXpUU05vU3A5QlRHUHJfenBjWFI3bFFUN01wNVJzWGFNTVZlWndGWUpUeWlLU2plSjRjaW1HTGxVQXY0bUpYdlZKNjBsN2szMVNOck9VekpVNlFQbmhpR1pERXdzcEVHQkVpc1M5d1czRXdmR3Z3alRLMF8xZmFQanpSak1VcDBJZlJYMGZMTlRheEhIUzBDS2dxd2RFSDI3X19QeHBMcWxWeDJfTXVQdlFmSVA3WldF?oc=5",
+   "source": "Benzinga",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-08",
+   "title": "FDA autoriza teste de NfL no sangue para esclerose múltipla",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdWdnR2RoSVI2S0cwRkNzT2pCRTBrSzZJZUl6Z2hOaWlZMmlSOWhzZmFyR0Z6MUFFWXNlaHg1UzRFTWloQmNDeDJYdGdTRUJHaVYybGFuQnQxVno2ZlN4c0dFVl91TzBPRUJqS3NVeW1neGc2MnhDZ05nQlF5VXFLRHRXNko0c1VQQjA2SG5NZDRzeG1QeW1KNEdpMENPUQ?oc=5",
+   "source": "Afya | Home",
+   "lang": "pt",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
   {
    "date": "2026-12-07",
    "title": "Petição cobra revisão no processo de aquisição de medicamento para esclerose múltipla pelo Ministério da Saúde",
@@ -11,39 +110,6 @@
    "reason": "fala de esclerose múltipla",
    "captured_at": "2026-12-07T22:24-03:00",
    "dedicated": false
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Off-label drug equally effective in MS with 6-month and 1-year dosing",
-   "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/04/off-label-drug-ms-equally-effective-6-month-versus-1-year-dosing-trial/",
-   "source": "Multiple Sclerosis News Today",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-12-07T22:24-03:00",
-   "dedicated": true
-  },
-  {
-   "date": "2026-12-03",
-   "title": "Cognitive function remains stable in MS patients on oral treatment",
-   "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/03/cognitive-function-remains-stable-ms-patients-oral-therapy/",
-   "source": "Multiple Sclerosis News Today",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-12-07T22:24-03:00",
-   "dedicated": true
-  },
-  {
-   "date": "2026-12-02",
-   "title": "Long-term data back safety of experimental nasal spray for MS",
-   "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/02/long-term-data-back-safety-experimental-nasal-spray-ms/",
-   "source": "Multiple Sclerosis News Today",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-12-07T22:24-03:00",
-   "dedicated": true
   },
   {
    "date": "2026-12-02",
@@ -264,75 +330,20 @@
    "reason": "fala de esclerose múltipla",
    "captured_at": "2026-11-16T11:50-03:00",
    "dedicated": true
-  },
-  {
-   "date": "2026-11-06",
-   "title": "Immunic Plans Phase 3 Progressive MS Trial After Mixed Phase 2 Results",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVkJXanFpQmxqX3g0THM1ZVJ2c0I3dWxRVkZ4czRVN0c3UjZhb0FOYjRzWmZkWDZBUFdVWFc4VTRSc2F6TkVrekFrT2tleXlSSncyaWtjZVFYTTl0TFhVVGU5Sk9jS01MYldLc2JIeWt0NUxabDAzbnllUkZEN1RZV2ZzeGF4VDZxQ1Mxa0dycDZLWDhhMi1xVnRn?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-09T09:56-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-11-03",
-   "title": "Experimental MS therapy outperforms approved treatment in two trials",
-   "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/03/experimental-ms-therapy-outperforms-approved-treatment-trials/",
-   "source": "Multiple Sclerosis News Today",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-09T09:56-03:00",
-   "dedicated": true
-  },
-  {
-   "date": "2026-11-03",
-   "title": "Health Canada approves (Pr)Ocrevus® (ocrelizumab) for treating pediatric relapsing-remitting multiple sclerosis",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTk9tVTFHQklnZndHd0lCRGNVVXZJUGVnZHNDVzJ2Nm9IUWxDcWo1V0J5M3lSVFRPQkVsZ19FRHI5OUVuM0dZYkJKbDZvck96eVlYOWRtWnpNdXpPdFZxLXZ4eWhPNjE5MXgwTWlseUJFWWhvZTh6NURtRVFYN1RqdmZRYUZzT1ZsVXlpVUN4MVQ1TlV5Y3BfcEcxbHQwcVlWU3VGNW1UdG92WGJlbFVSOFIyb25sSTFxNUE4SHN5OTNTamx5WlhwaG1fYUJwUW9VcnhpRGlWc2NEenMtUmRv?oc=5",
-   "source": "BioSpace",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-09T09:56-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-10-31",
-   "title": "Número de pessoas tratando esclerose múltipla no SUS cresce 26% em 4 anos",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX1pZZVdMZ1NRWjFhaXpsTEhXZ25XMjZQWV9idnBkWGVRcEg4ODBZWVBodTVrU0JSQlJ0S1Z5azU0Zk9DZ2pjSTVpMnVjZkUwWnlnNWp1U0NzQjVoY0xVM1ByWnBKNEFhSGQwcEc5ZTRNanpUaktiaTM3LXQ4SUV0WmtWSXg3WlB5R0o5U0xadDEzZw?oc=5",
-   "source": "Paranashop",
-   "lang": "pt",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-02T09:51-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-10-30",
-   "title": "Immunic highlights progressive MS research and Phase 3 outlook at MSToronto2026",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNYTRXU2pxcy03MjZlTHpwcDB0MGJ0cWdjSjVkVnVvWTBYNnZ0WkpndVFvSUt5NDBadzdLdWdLYjIxbW5KVEhvaXdWeGNNQnIyUzdxLU54STZPZk9qRHd6VU9LSkRNSVdNdkdmT25FUmpuMG04Z21zeGptM1JaSFBISWtiVXJXaG1SUk9ES1dtR0xJVjlzVkNEQ2pnc0ZpTXN5MmNYaXNEdTdzV0djMkR5UmVMTmoxb2syRXdNNG82R19zYU1LVFBRQllzbWx5ZEVxM2pzNUQza2FVSFZFSUhUV0E4dFc?oc=5",
-   "source": "Proactive financial news",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-02T09:51-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-10-29",
-   "title": "Immunic to host virtual R&D Day on progressive MS, plans Phase 3 trial for vidofludimus calcium in 2026",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUjNWN0d6Q2ZzV1FlTUhuREdHXy13NG9JZFFZUC1nbnBGOTZNOU92ZGN5djFFT3U2dEg0R0FVbnVzNkwydHkzLVVadXZXemtuR25RY2JuRGthWXFXSklvVWxmUjBIdnBGLVdmZ2UyUEE2Y2E1ZTkxWkVETkdpNlFEOHZ5VUJkaGdjUHM1RDJqUXVWMjRzRU1BME5HR2ttY0t0b3N0MzIzWHczQQ?oc=5",
-   "source": "Pluang",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-02T09:51-03:00",
-   "dedicated": false
   }
  ],
  "review": [
+  {
+   "date": "2026-12-09",
+   "title": "Vidofludimus calcium misses the primary endpoint in topline phase 3 ENSURE-1 and ENSURE-2 results",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc01fTmFfR3EwYlVzRlVWdS1sa09Mc0k3YmhrWWlEZmZyLXUwd1hyVWhpejQ1ZWctTXFCckF1aDhQb0licmpoa2hmdWc2YUQtRDlSODVteU0tM1pJaW9DTGlRZ0NMT3FsejFHNVpuVm9UdEJ2azAwWnNKbXhSdlhWN1BvSy1KWTFLbldOS2Q2TnQ1b1R2ZkNGVXoyaXN1WGE2Rnp2QXpVR2hfUDNGYk05OE5jTkEtSlRfakU2cjFuVXJsTDNNZnBHa2Nn?oc=5",
+   "source": "2 Minute Medicine",
+   "lang": "en",
+   "status": "revisao",
+   "reason": "remédio ligado à EM, mas a notícia não cita a doença",
+   "captured_at": "2026-12-15T06:35-03:00",
+   "dedicated": false
+  },
   {
    "date": "2026-11-30",
    "title": "Health Canada Approves Ocrevus SC for MS",
@@ -430,28 +441,6 @@
    "status": "revisao",
    "reason": "remédio ligado à EM, mas a notícia não cita a doença",
    "captured_at": "2026-11-02T09:51-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-10-26",
-   "title": "Novartis Reports Lower Relapse Rates and No Hy’s Law Cases in Phase 3 Remibrutinib MS Trials",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQckFhbnVaRHpWUm1JS2pqR0J0T1pCNjFvdlhhLVpyUE5STzc4LUtURzVibHJ2WldUc0tIc21XQjctencxenhlYTQtSWlqQVVxOGRvN1VXM2JsWlNWMllyMlFUanF4dXF1ajZMZFZyOVhkeGNDVVFRMUoyV1l2MV9zMDFMa1laWmtUVlFFUjF3TlJhZ18xLWdYVGFjNVYzdw?oc=5",
-   "source": "Yahoo Finance",
-   "lang": "en",
-   "status": "revisao",
-   "reason": "remédio ligado à EM, mas a notícia não cita a doença",
-   "captured_at": "2026-10-26T11:34-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-10-23",
-   "title": "Novartis remibrutinib delivered comprehensive disease control in Phase III RMS trials, with proven, robust safety profile",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOQUloNGNYNnExVE5uMVgyVFhnQ1Q4eEQyQmM5QkQzQVhta0hCUGJESDdsekp1cUJQc1d2QmlHVW1qUi1qZWhvUkZVcHBhT2FTTWdUSmtHWDZvUXNzMTdZX1BiYldsZ05FYk9zZ08zMmVZLUVCUmhqQzZBbHFMNWlmU0pqbmhJRmd4c3NqdUlDUWhURmQwZDNLakxSSnRzQ2lwWHNpd1d6dFFRSWxlLUFDMlRmQzJhWkZjZTRsUnIySXhLcjJ0dnZXMXQya1RPdjdVd0RvQU5aaXNla1NPNWY3QmhaX19pSU0wdDQtRndPR0VmdmhoNS1XM19vU3NCRGpzRFU0eFduZHVKeDNzaUREdDFITmhLMGQ4MnhJ?oc=5",
-   "source": "GlobeNewswire",
-   "lang": "en",
-   "status": "revisao",
-   "reason": "remédio ligado à EM, mas a notícia não cita a doença",
-   "captured_at": "2026-10-26T11:34-03:00",
    "dedicated": false
   }
  ],
