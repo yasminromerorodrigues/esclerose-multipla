@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:17+00:00",
+ "updated": "2026-12-15T05:50+00:00",
  "news": [
   {
    "title": "Terapeuta Bruna Neri transforma experiência com esclerose múltipla em livro",
@@ -210,5 +210,7 @@
    "date": "2026-10-07"
   }
  ],
- "errors": []
+ "errors": [
+  "news: HTTP Error 503: Service Unavailable"
+ ]
 }
