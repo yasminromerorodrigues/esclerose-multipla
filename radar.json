@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:28+00:00",
+ "updated": "2026-12-19T14:47+00:00",
  "news": [
   {
    "title": "Matosinhos abre clínica dedicada à Esclerose Múltipla com cerca de 300 doentes em acompanhamento",
@@ -94,6 +94,13 @@
  ],
  "papers": [
   {
+   "title": "Prevalence of type 1 diabetes in the multiple sclerosis population: A systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43118811/",
+   "journal": "Multiple sclerosis and related disorders",
+   "date": "2027-01-01",
+   "type": "Metanálise"
+  },
+  {
    "title": "Fatigue and sleep among patients with multiple sclerosis: A systematic review and meta-analysis.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43110465/",
    "journal": "Multiple sclerosis and related disorders",
@@ -108,8 +115,22 @@
    "type": "Metanálise"
   },
   {
+   "title": "Validity and reliability of digital cognitive assessments in multiple sclerosis: a systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43068619/",
+   "journal": "Multiple sclerosis and related disorders",
+   "date": "2027-01-01",
+   "type": "Metanálise"
+  },
+  {
    "title": "Effects of exercise on quality of life and health outcomes in people with multiple sclerosis: A systematic review and meta-analysis.",
    "url": "https://pubmed.ncbi.nlm.nih.gov/43067211/",
+   "journal": "Multiple sclerosis and related disorders",
+   "date": "2027-01-01",
+   "type": "Metanálise"
+  },
+  {
+   "title": "Is it safe to stop? Predictors and outcomes of treatment discontinuation in multiple sclerosis: a systematic review and meta-analysis.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43063762/",
    "journal": "Multiple sclerosis and related disorders",
    "date": "2027-01-01",
    "type": "Metanálise"
@@ -171,17 +192,10 @@
    "type": "Revisão sistemática"
   },
   {
-   "title": "The effect of online training on the quality of life of caregivers of patients with multiple sclerosis: a randomized field trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43133323/",
-   "journal": "BMC neurology",
-   "date": "2026-09-15",
-   "type": "Ensaio clínico randomizado"
-  },
-  {
-   "title": "Effects of a virtual reality-based nature video intervention on sleep quality and mental well-being in patients with multiple sclerosis: a randomized controlled trial.",
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43095329/",
-   "journal": "Turkish journal of medical sciences",
-   "date": "2026-07-21",
+   "title": "Impact of plantar extracorporeal shock wave therapy on somatosensory function, spatiotemporal gait parameters, and postural stability in multiple sclerosis: A randomized controlled trial.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43200273/",
+   "journal": "Journal of bodywork and movement therapies",
+   "date": "2026-10-01",
    "type": "Ensaio clínico randomizado"
   }
  ],
@@ -239,5 +253,7 @@
    "date": "2026-10-13"
   }
  ],
- "errors": []
+ "errors": [
+  "news: HTTP Error 503: Service Unavailable"
+ ]
 }
