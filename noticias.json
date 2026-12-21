@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-15T09:35:10+00:00",
+ "updated": "2026-12-21T20:51:20+00:00",
  "watch": [
+  {
+   "date": "2026-12-15",
+   "title": "FDA puts myelin-repairing therapy for relapsing MS on development fast track",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbS0wNmhYS2lEcy01MEhkM1pMT1NoWlpYdDZ5dEk5WUJZZGJIOC1jb1lENkI1R0k4WVZoci05STdaQzh5OUJrdlkzRXl1cHBqb29qa3FHdS1QeEFadktLX2VOcHNVemROajR1eV9PaWlHeDh5RHRfNXFfejdycHQtUE1sckFNdUhGU0dibGIwTU5nTmFLUFJpeU1qRE5aWXhKYVh5SkFFcEUyM1lDcjFGejcwM0RscER2Q0N2QWozQkJaTldOeDhV?oc=5",
+   "source": "Multiple Sclerosis News Today",
+   "lang": "en",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-21T17:51-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Anvisa aprova novos medicamentos para hemofilia A, esclerose múltipla e pacientes com câncer",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcWpoZmh3SV9fU2NtQi04UEtLVDFpb2RSd1FoaUFJZDlYaC0yMXkxWmVpRGFiUmZLQXNHQzRaaVh0dE1fZWdOOG5YYkxYdUxBNnpDOGdLdTJWVHJqVHZtdW5lc1pqaGJmQlVVamtkdXExQzhZOGJoLWkyMF92aDUzcW1JOU9weHE2cmM5T3BHLWR1UlprdGlmV3JFbjBiMjN5SDBHNmRSRmJLX1B1VGJ0VnJfNjI2TlJkX1E?oc=5",
+   "source": "Âncora 1",
+   "lang": "pt",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-21T17:51-03:00",
+   "dedicated": false
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Ministério da Saúde abre consulta pública sobre rituximabe para esclerose múltipla no SUS",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcTBnMXZJak5yeFYxbEhibHF3SjFNRkpTMTcyY0JjejB2YnNqWVpHRWRYWFY5d3JpUXl6Z0xmVWNSX2lIWWRQb3pYVm0xbWhRMTVsS2dDYU0wV0JlRy11eTVTU3lNM0licnRSeTVzd0RIWnhrd256YlRIMGxLV083WTFTTVd5ZFNCOTltS2pJcklxWDBiZTRCR3dudDlPWDF2dFE2OQ?oc=5",
+   "source": "atlaspublico.com.br",
+   "lang": "pt",
+   "status": "aprovado",
+   "reason": "fala de esclerose múltipla",
+   "captured_at": "2026-12-21T17:51-03:00",
+   "dedicated": false
+  },
   {
    "date": "2026-12-10",
    "title": "Find Therapeutics Announces FDA Fast Track Designation for Tasronetide (FTX-101) for Relapsing Forms of Multiple Sclerosis",
@@ -11,17 +44,6 @@
    "reason": "fala de esclerose múltipla",
    "captured_at": "2026-12-15T06:35-03:00",
    "dedicated": false
-  },
-  {
-   "date": "2026-12-09",
-   "title": "Developer discontinuing drug for relapsing MS, halting ongoing trials",
-   "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/12/09/oral-therapy-relapsing-ms-fails-meet-key-goal-phase-3-clinical-trials/",
-   "source": "Multiple Sclerosis News Today",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-12-15T06:35-03:00",
-   "dedicated": true
   },
   {
    "date": "2026-12-09",
@@ -308,28 +330,6 @@
    "reason": "fala de esclerose múltipla",
    "captured_at": "2026-11-16T11:50-03:00",
    "dedicated": false
-  },
-  {
-   "date": "2026-11-13",
-   "title": "Immunic (IMUX) confirma resultados de Fase 3 para esclerose múltipla em dezembro de 2026",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3VDUkRHRHNDTUZ4RThxcWstS2RuRkoweWo5MWdvdUhSZHgwZGtCVVZiMjJsZ1AwUk9UZzBHX0xNYWd2eHd6dGNidXpneVFUM0owM1RpS0xTZW1QOUVhOU9LYnllOVRXME9kX1B2aF9WcDlQbXlMRUduN21WOWZOT3pZa3piZUlM?oc=5",
-   "source": "ADVFN",
-   "lang": "pt",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-16T11:50-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-11-12",
-   "title": "Early start on now-approved MS drug seen to limit progression over 10 years",
-   "url": "https://multiplesclerosisnewstoday.com/news-posts/2026/11/12/early-start-approved-ms-drug-trial-limits-10-year-disability-progression/",
-   "source": "Multiple Sclerosis News Today",
-   "lang": "en",
-   "status": "aprovado",
-   "reason": "fala de esclerose múltipla",
-   "captured_at": "2026-11-16T11:50-03:00",
-   "dedicated": true
   }
  ],
  "review": [
@@ -430,17 +430,6 @@
    "status": "revisao",
    "reason": "remédio ligado à EM, mas a notícia não cita a doença",
    "captured_at": "2026-11-30T22:14-03:00",
-   "dedicated": false
-  },
-  {
-   "date": "2026-10-31",
-   "title": "Remibrutinib Phase 3 Results in RMS, Blood Pressure Variability Findings, and Updated Stroke Rehabilitation Guidelines",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNclJxRHM3WlFkSUY4NkNMRWFDUnNBQ3ZfbFdTcURha1ZhOFNTcWxqRlpUWk9TVmpKaXhmTFZGYnIwT2lneWlpYThZbExsZlFHb2hTOE5zN1VWeGNIZS1Uc0lFT0NMOUo3X2NnQnM4dHhQcEtHVXV3ZWVScnpnRjM4MXRaSjJtS01YdHRyM1A2V05tVEVRS19KUWhqYkxNN0h3LUtmZUVCSmRoczJKLWQwM3BKZG9nd2tlZEVfQmlydktqcEhYLUhKVkdmY243clMzaC1yYnpNaVBsa08z?oc=5",
-   "source": "NeurologyLive",
-   "lang": "en",
-   "status": "revisao",
-   "reason": "remédio ligado à EM, mas a notícia não cita a doença",
-   "captured_at": "2026-11-02T09:51-03:00",
    "dedicated": false
   }
  ],
